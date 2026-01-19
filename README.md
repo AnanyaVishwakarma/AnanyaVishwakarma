@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Currently working on an Ecommerce Website<br>I'm looking to collaborate on Front-end<br>I'm looking for help with Backend<br>I'm currently learning EJS & Spring Framework<br>You can ask me about Java<br>
+I'm Currently Building an Ecommerce Website<br>I'm looking to collaborate on Front-end<br>I'm looking for help with Backend<br>I'm currently learning EJS & Spring Framework<br>You can ask me about Java<br>
 
 
 ## 🌐 Socials:
